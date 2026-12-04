@@ -109,7 +109,7 @@
 <!-- VWEB:PUBLIC-REPOS:START -->
 ## Public project directory
 
-**26 public project repositories**, automatically synced from GitHub. Private work remains private.
+**27 public project repositories**, automatically synced from GitHub. Private work remains private.
 
 ### PHP / Laravel
 
@@ -150,6 +150,7 @@
 | [motion-design-skill ](https://github.com/vweb-dev/motion-design-skill) | Unclassified |
 | [Open-Typer ](https://github.com/vweb-dev/Open-Typer) | Unclassified |
 | [OpenBoard ](https://github.com/vweb-dev/OpenBoard) | Unclassified |
+| [openPlan3D ](https://github.com/vweb-dev/openPlan3D) | Unclassified |
 | [reanimate ](https://github.com/vweb-dev/reanimate) | Unclassified |
 | [shopify-app ](https://github.com/vweb-dev/shopify-app) | Unclassified |
 | [socium ](https://github.com/vweb-dev/socium) | Unclassified |
