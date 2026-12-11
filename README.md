@@ -109,7 +109,7 @@
 <!-- VWEB:PUBLIC-REPOS:START -->
 ## Public project directory
 
-**28 public project repositories**, automatically synced from GitHub. Private work remains private.
+**31 public project repositories**, automatically synced from GitHub. Private work remains private.
 
 ### PHP / Laravel
 
@@ -128,7 +128,9 @@
 | [Interface-Front ](https://github.com/vweb-dev/Interface-Front) | JavaScript |
 | [PCMEA-Connect ](https://github.com/vweb-dev/PCMEA-Connect) | TypeScript |
 | [POD-WP ](https://github.com/vweb-dev/POD-WP) | Unclassified |
+| [rentacar ](https://github.com/vweb-dev/rentacar) | CSS |
 | [studyapp ](https://github.com/vweb-dev/studyapp) | Unclassified |
+| [vweb.dev-html ](https://github.com/vweb-dev/vweb.dev-html) | HTML |
 | [yasser.ai- ](https://github.com/vweb-dev/yasser.ai-) | Unclassified |
 
 ### Utilities & Tools
@@ -157,6 +159,7 @@
 | [socium ](https://github.com/vweb-dev/socium) | Unclassified |
 | [swarm-cursors ](https://github.com/vweb-dev/swarm-cursors) | Unclassified |
 | [taskreminder ](https://github.com/vweb-dev/taskreminder) | PHP |
+| [Unlimited-SVG ](https://github.com/vweb-dev/Unlimited-SVG) | Unclassified |
 | [vapsstore ](https://github.com/vweb-dev/vapsstore) | Unclassified |
 
 <sub>Only public metadata is used. Directory refresh is scheduled; empty, template and upstream repositories are not necessarily completed VWEB.DEV products.</sub>
