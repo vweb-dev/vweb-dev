@@ -109,7 +109,7 @@
 <!-- VWEB:PUBLIC-REPOS:START -->
 ## Public project directory
 
-**31 public project repositories**, automatically synced from GitHub. Private work remains private.
+**38 public project repositories**, automatically synced from GitHub. Private work remains private.
 
 ### PHP / Laravel
 
@@ -117,6 +117,7 @@
 |---|---|
 | [booking-jules ](https://github.com/vweb-dev/booking-jules) | PHP |
 | [connect.vweb.dev ](https://github.com/vweb-dev/connect.vweb.dev) | JavaScript |
+| [fashion.vweb.dev ](https://github.com/vweb-dev/fashion.vweb.dev) | PHP |
 | [luxury-talent-booking-rce ](https://github.com/vweb-dev/luxury-talent-booking-rce) | PHP |
 
 ### Applications & Websites
@@ -148,12 +149,18 @@
 | [api-anything ](https://github.com/vweb-dev/api-anything) | Unclassified |
 | [envato-elements-downloader ](https://github.com/vweb-dev/envato-elements-downloader) | Unclassified |
 | [Filee ](https://github.com/vweb-dev/Filee) | Unclassified |
+| [kilnhouse-tin-can-playbook ](https://github.com/vweb-dev/kilnhouse-tin-can-playbook) | Unclassified |
+| [lays-crunch-experience ](https://github.com/vweb-dev/lays-crunch-experience) | Unclassified |
+| [lipstick-3d-site-notes ](https://github.com/vweb-dev/lipstick-3d-site-notes) | Unclassified |
 | [Microsoft-Activation-Scripts ](https://github.com/vweb-dev/Microsoft-Activation-Scripts) | Batchfile |
 | [motion-design-skill ](https://github.com/vweb-dev/motion-design-skill) | Unclassified |
+| [noolam-saree-showcase ](https://github.com/vweb-dev/noolam-saree-showcase) | Unclassified |
 | [Open-Typer ](https://github.com/vweb-dev/Open-Typer) | Unclassified |
 | [OpenBoard ](https://github.com/vweb-dev/OpenBoard) | Unclassified |
 | [openPlan3D ](https://github.com/vweb-dev/openPlan3D) | Unclassified |
+| [perfume-ecorce-showcase ](https://github.com/vweb-dev/perfume-ecorce-showcase) | Unclassified |
 | [reanimate ](https://github.com/vweb-dev/reanimate) | Unclassified |
+| [restaurant-premium ](https://github.com/vweb-dev/restaurant-premium) | Unclassified |
 | [scrcpy ](https://github.com/vweb-dev/scrcpy) | Unclassified |
 | [shopify-app ](https://github.com/vweb-dev/shopify-app) | Unclassified |
 | [socium ](https://github.com/vweb-dev/socium) | Unclassified |
