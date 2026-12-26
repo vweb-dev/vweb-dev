@@ -109,7 +109,7 @@
 <!-- VWEB:PUBLIC-REPOS:START -->
 ## Public project directory
 
-**39 public project repositories**, automatically synced from GitHub. Private work remains private.
+**38 public project repositories**, automatically synced from GitHub. Private work remains private.
 
 ### PHP / Laravel
 
@@ -130,7 +130,6 @@
 | [PCMEA-Connect ](https://github.com/vweb-dev/PCMEA-Connect) | TypeScript |
 | [POD-WP ](https://github.com/vweb-dev/POD-WP) | Unclassified |
 | [rentacar ](https://github.com/vweb-dev/rentacar) | CSS |
-| [skill.vweb.dev ](https://github.com/vweb-dev/skill.vweb.dev) | PowerShell |
 | [studyapp ](https://github.com/vweb-dev/studyapp) | Unclassified |
 | [vweb.dev-html ](https://github.com/vweb-dev/vweb.dev-html) | HTML |
 | [yasser.ai- ](https://github.com/vweb-dev/yasser.ai-) | Unclassified |
