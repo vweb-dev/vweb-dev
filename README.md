@@ -109,7 +109,7 @@
 <!-- VWEB:PUBLIC-REPOS:START -->
 ## Public project directory
 
-**38 public project repositories**, automatically synced from GitHub. Private work remains private.
+**39 public project repositories**, automatically synced from GitHub. Private work remains private.
 
 ### PHP / Laravel
 
@@ -125,6 +125,7 @@
 | Repository | GitHub language |
 |---|---|
 | [CanPak-web-app ](https://github.com/vweb-dev/CanPak-web-app) | PowerShell |
+| [education-os-downloads ](https://github.com/vweb-dev/education-os-downloads) | Unclassified |
 | [folting-filter-menu ](https://github.com/vweb-dev/folting-filter-menu) | Unclassified |
 | [Interface-Front ](https://github.com/vweb-dev/Interface-Front) | JavaScript |
 | [PCMEA-Connect ](https://github.com/vweb-dev/PCMEA-Connect) | TypeScript |
